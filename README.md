@@ -34,11 +34,11 @@
 
 ### 📱 [Família em Foco • Gestão de Hábitos & Rotina PWA](https://github.com/davirian-dev/familia-em-foco)
 > **Aplicação Web Completa & PWA** para centralizar rotina de estudos, hábitos familiares diários (streaks), controle parental com PIN de segurança e relatórios.
-* 🌐 **Acesse ao vivo**: [familiaemfoco.online](https://familiaemfoco.online)
+* 🌐 **Acesse ao vivo**: [family-growth-app-dusky.vercel.app](https://family-growth-app-dusky.vercel.app/)
 
-### 🛒 [FutStore • E-Commerce de Mantos & Camisas](https://github.com/davirian-dev/futstore)
+### 🛒 [FutStore Brasil • E-Commerce de Mantos & Camisas](https://github.com/davirian-dev/futstore)
 > **Loja Virtual Completa** com catálogo de mantos sagrados, cálculo de frete, carrinho e rastreamento nos padrões do CDC e LGPD.
-* 🌐 **Acesse a loja**: [futstore.vercel.app](https://futstore.vercel.app)
+* 🌐 **Acesse a loja**: [futstore-brasil.vercel.app](https://futstore-brasil.vercel.app)
 
 ### 💼 [Portfólio Corporativo • Davi Rian Tech](https://davirian-tech.vercel.app)
 > **Apresentação de Serviços Corporativos** com simulador de orçamentos em tempo real e visual dark moderno com shaders em Canvas2D.
