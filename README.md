@@ -2,14 +2,14 @@
 
 <div align="center">
 
-[![Estudante ADS](https://img.shields.io/badge/Formação-Estudante_de_ADS-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://linktr.ee/daviriann)
-[![Portfólio & Redes](https://img.shields.io/badge/Linktree-daviriann-green?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/daviriann)
+[![Portfólio Tech](https://img.shields.io/badge/Portfólio-davirian--tech-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://davirian-tech.vercel.app)
+[![Hub de Links](https://img.shields.io/badge/Hub_Oficial-davirian--links-06B6D4?style=for-the-badge&logo=linktree&logoColor=white)](https://davirian-links.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-davirian--dev-black?style=for-the-badge&logo=github)](https://github.com/davirian-dev)
 
-### 🚀 Desenvolvedor Web em Formação | Graduando em Análise e Desenvolvimento de Sistemas (ADS)
+### 🚀 Software Engineer & Arquiteto de Automações com IA | Graduando ADS
 
 <p align="center">
-  <i>"Foco em criar softwares práticos, funcionais e com impacto real no dia a dia das pessoas e famílias."</i>
+  <i>"Transformando lógica, IA e código em produtos digitais de alta performance e impacto real."</i>
 </p>
 
 </div>
@@ -19,20 +19,29 @@
 ## 👨‍💻 Sobre Mim
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas (ADS)**.
-- 💡 Apaixonado por transformar desafios do cotidiano em soluções tecnológicas acessíveis e eficientes.
-- 🛠️ Experiência prática no desenvolvimento de aplicações web completas, responsivas (*Mobile-First*) e com tecnologia **PWA (Progressive Web App)**.
-- 🎯 Buscando sempre evoluir boas práticas de código, arquitetura limpa, segurança e experiência do usuário (UX/UI).
+- 💡 Arquiteto de automações com IA (Whisper, modelos multimodais, Baileys e pipelines de vídeo).
+- 🛠️ Desenvolvimento full-stack moderno, APIs escaláveis, SPAs responsivas e PWAs de alta conversão.
+- 🎯 Foco em código limpo, arquitetura desacoplada, alta performance e experiência do usuário (UX/UI).
 
 ---
 
-## 🌟 Projeto em Destaque
+## 🏛️ Ecossistema de Projetos em Destaque
 
-### 📱 [Família em Foco • Gestão, Estudos & Saúde](https://github.com/davirian-dev/familia-em-foco)
-> **Aplicação Web Completa & PWA** desenvolvida para centralizar a rotina acadêmica dos pais na faculdade, estudos escolares dos filhos, acompanhamento de saúde com cálculo automático de IMC, rotina diária de hábitos e finanças familiares.
+### 🤖 [Davi Bot • SaaS de Automação de Vídeos com IA](https://github.com/davirian-dev/davi-bot)
+> **SaaS Studio Completo** para criadores de conteúdo e canais dark: transcrição rápida com Whisper Turbo, geração de roteiros virais, cortes automatizados e capas A/B em alta resolução.
+* 🌐 **Landing Page**: [davi-bot-site.vercel.app](https://davi-bot-site.vercel.app)
+* ⚡ **Painel Demo Ao Vivo**: [davi-bot-site.vercel.app/painel/](https://davi-bot-site.vercel.app/painel/)
 
-* 🌐 **Acesse ao vivo**: [davirian-dev.github.io/familia-em-foco](https://davirian-dev.github.io/familia-em-foco/)
-* 🔒 **Segurança**: Proteção de perfis de administrador com PIN de 4 dígitos.
-* 📦 **Tecnologias**: HTML5, Tailwind CSS, JavaScript Moderno (ES6+), PWA, Service Workers e Gráficos SVG.
+### 📱 [Família em Foco • Gestão de Hábitos & Rotina PWA](https://github.com/davirian-dev/familia-em-foco)
+> **Aplicação Web Completa & PWA** para centralizar rotina de estudos, hábitos familiares diários (streaks), controle parental com PIN de segurança e relatórios.
+* 🌐 **Acesse ao vivo**: [familiaemfoco.online](https://familiaemfoco.online)
+
+### 🛒 [FutStore • E-Commerce de Mantos & Camisas](https://github.com/davirian-dev/futstore)
+> **Loja Virtual Completa** com catálogo de mantos sagrados, cálculo de frete, carrinho e rastreamento nos padrões do CDC e LGPD.
+* 🌐 **Acesse a loja**: [futstore.vercel.app](https://futstore.vercel.app)
+
+### 💼 [Portfólio Corporativo • Davi Rian Tech](https://davirian-tech.vercel.app)
+> **Apresentação de Serviços Corporativos** com simulador de orçamentos em tempo real e visual dark moderno com shaders em Canvas2D.
 
 ---
 
@@ -40,10 +49,12 @@
 
 <div align="center">
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -53,8 +64,10 @@
 
 ## 📬 Conecte-se Comigo
 
-* 🌐 **Hub de Contatos e Projetos**: [linktr.ee/daviriann](https://linktr.ee/daviriann)
-* 💼 **GitHub**: [github.com/davirian-dev](https://github.com/davirian-dev)
+* 🌐 **Hub Central de Links**: [davirian-links.vercel.app](https://davirian-links.vercel.app)
+* 💼 **Portfólio**: [davirian-tech.vercel.app](https://davirian-tech.vercel.app)
+* 💬 **WhatsApp Comercial**: [+55 (71) 9681-5876](https://wa.me/557196815876)
+* 🐙 **GitHub**: [github.com/davirian-dev](https://github.com/davirian-dev)
 
 ---
 
