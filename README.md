@@ -40,8 +40,17 @@
 > **Loja Virtual Completa** com catálogo de mantos sagrados, cálculo de frete, carrinho e rastreamento nos padrões do CDC e LGPD.
 * 🌐 **Acesse a loja**: [futstore-brasil.vercel.app](https://futstore-brasil.vercel.app)
 
-### 💼 [Portfólio Corporativo • Davi Rian Tech](https://davirian-tech.vercel.app)
+### 💼 [Portfólio Corporativo • Davi Rian Tech](https://github.com/davirian-dev/davirian-tech)
 > **Apresentação de Serviços Corporativos** com simulador de orçamentos em tempo real e visual dark moderno com shaders em Canvas2D.
+* 🌐 **Acesse o portfólio**: [davirian-tech.vercel.app](https://davirian-tech.vercel.app)
+
+### 🌐 [Portal da Comunidade • Davirian Fut & Gamer](https://github.com/davirian-dev/davirian-site)
+> **Portal Unificado de Comunidade e Hub de Links** com galeria de vídeos e integração aos canais de games e esportes.
+* 🌐 **Acesse o portal**: [davirian-site.vercel.app](https://davirian-site.vercel.app)
+
+### 📚 [Cursos & Estudos • Telegram Hub](https://github.com/davirian-dev/cursos-telegram-hub)
+> **Plataforma Educacional e Hub de Recursos** com conformidade LGPD e navegação otimizada.
+* 🌐 **Acesse o hub**: [cursos.davirian.dev](https://cursos.davirian.dev)
 
 ---
 
